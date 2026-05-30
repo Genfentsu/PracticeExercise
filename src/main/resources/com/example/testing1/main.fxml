@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="450.0" prefWidth="650.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.testing1.Controller">
+    <children>
+        <VBox layoutX="20.0" layoutY="30.0" spacing="15.0">
+            <children>
+                <Label text="Student Name:" />
+                <TextField fx:id="txtName" prefWidth="180.0" />
+                <Label text="Course:" />
+                <TextField fx:id="txtCourse" prefWidth="180.0" />
+                <Label text="Year Level:" />
+                <ChoiceBox fx:id="cbYear" prefWidth="180.0" />
+                <HBox spacing="10.0">
+                    <children>
+                        <Button mnemonicParsing="false" onAction="#addStudent" text="Add" />
+                        <Button mnemonicParsing="false" onAction="#updateStudent" text="Update" />
+                    </children>
+                </HBox>
+                <HBox spacing="10.0">
+                    <children>
+                        <Button mnemonicParsing="false" onAction="#deleteStudent" text="Delete" />
+                        <Button mnemonicParsing="false" onAction="#clearFields" text="Clear" />
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+        <TableView fx:id="table" layoutX="230.0" layoutY="30.0" prefHeight="380.0" prefWidth="400.0">
+            <columns>
+                <TableColumn fx:id="colId" prefWidth="50.0" text="ID" />
+                <TableColumn fx:id="colName" prefWidth="130.0" text="Name" />
+                <TableColumn fx:id="colCourse" prefWidth="110.0" text="Course" />
+                <TableColumn fx:id="colYear" prefWidth="105.0" text="Year Level" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

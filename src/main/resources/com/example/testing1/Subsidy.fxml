@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.testing1.HelloController">
+   <center>
+      <VBox BorderPane.alignment="CENTER">
+         <children>
+            <HBox>
+               <children>
+                  <Label text="Input Hours:" />
+                  <TextField fx:id="txtHours" />
+               </children>
+            </HBox>
+            <HBox>
+               <children>
+                  <Label text="Subsidy Type:" />
+                  <ChoiceBox fx:id="subsidyChoiceBox" prefWidth="150.0" />
+               </children>
+            </HBox>
+            <HBox>
+               <children>
+                  <Button alignment="CENTER" mnemonicParsing="false" onAction="#onCalculateClick" prefHeight="26.0" prefWidth="223.0" text="Calculate Subsidy" textFill="#160fea" />
+               </children>
+            </HBox>
+            <HBox>
+               <children>
+                  <Label fx:id="lblResult" text="Total Subsidy:" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </center>
+   <top>
+      <Label text="Student Subsidy" BorderPane.alignment="CENTER" />
+   </top>
+</BorderPane>
